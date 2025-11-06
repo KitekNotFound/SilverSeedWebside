@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Panel Klienta</h1>
+<form method="POST">
+  <input type="text" name="first_name" placeholder="Imię" required>
+  <input type="text" name="last_name" placeholder="Nazwisko" required>
+  <input type="email" name="email" placeholder="Email" required>
+  <textarea name="description" placeholder="Opisz swoją stronę..." rows="5" required></textarea>
+  <button type="submit">Wyślij zgłoszenie</button>
+</form>
+<a href="{{ url_for('logout') }}" class="logout">Wyloguj</a>
+{% endblock %}
